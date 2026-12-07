@@ -195,8 +195,7 @@ a:hover .logo-mark{transform:rotate(60deg)}
 @keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
 .hero-tag em::after{background:linear-gradient(90deg,#CFC6EC,#BFD9EE,#C6DDC5,#F6DDA8,#F7CDB5,#F2C3D0,#CFC6EC,#BFD9EE);background-size:200% 100%;animation:sweep 1.2s cubic-bezier(.2,.75,.15,1) 1.4s both,shimmer 4s linear 2.6s infinite}
 @keyframes shimmer{to{background-position:-200% 0}}
-.twerk{display:inline-block;transform-origin:50% 90%;animation:twerk 6s ease-in-out 2.8s infinite;cursor:default}
-.twerk:hover{animation:twerk-now .9s ease-in-out infinite}
+.twerk{display:inline-block;transform-origin:50% 90%;animation:twerk-now .9s ease-in-out 1.6s infinite;cursor:default}
 @keyframes twerk{0%,86%,100%{transform:none}88%{transform:skewX(-9deg) translateY(2px)}90%{transform:skewX(8deg) translateY(-1px)}92%{transform:skewX(-7deg) translateY(2px)}94%{transform:skewX(5deg)}96%{transform:skewX(-3deg) translateY(1px)}}
 @keyframes twerk-now{0%,100%{transform:none}20%{transform:skewX(-10deg) translateY(3px)}40%{transform:skewX(9deg) translateY(-1px)}60%{transform:skewX(-8deg) translateY(3px)}80%{transform:skewX(6deg)}}
 .hero-terms b{font-weight:inherit;display:inline-block;animation:lift .9s cubic-bezier(.2,.75,.15,1) calc(1.6s + var(--i)*.18s) both}
