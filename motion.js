@@ -16,6 +16,20 @@
   }
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero photo and its pastel bloom drift apart a little as the pointer moves (desktop only).
+  const art = document.querySelector('.hero-art');
+  if (art && !reduced && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let frame = 0;
+    window.addEventListener('pointermove', (event) => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        art.style.setProperty('--px', (event.clientX / innerWidth - 0.5).toFixed(3));
+        art.style.setProperty('--py', (event.clientY / innerHeight - 0.5).toFixed(3));
+      });
+    }, { passive: true });
+  }
   if (reduced || !('IntersectionObserver' in window)) return;
 
   // The testimonial types itself in, word by word, when it scrolls into view.
