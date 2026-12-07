@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SAMA · A Heartful Ecstatic Dance Ceremony · Ubud</title>
+<title>SAMA · A Soulful Ecstatic Dance Ceremony · Ubud</title>
 <meta name="description" content="From tears to twerking. From stillness to wildness. From letting go to coming alive. SAMA brings multi-genre ecstatic dance, cacao, live music and gentle somatic release to InMovement, Ubud. December 12, 2026 · 11 a.m. to 1:30 p.m..">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Hanken+Grotesk:ital,wght@0,400..600;1,400..600&amp;display=swap" rel="stylesheet">
@@ -142,12 +142,78 @@ a:hover .logo-mark{transform:rotate(60deg)}
 .no-sdt .in{opacity:1!important;transform:none!important}
 @media (max-width:600px){.hero-orb{display:none}.cta-wrap::before{filter:blur(8px)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta,.ghost,.faq-plus,.logo-mark{transition:none}.genres li,.drift,.rise,.progress,.hero-orb,.bloom,.petal,.letters span,.lift,.cta-wrap::before,.cta-wrap::after,.marquee-track,.feel-dot,.pulse,.spin,.grow,.feelings li,.typed .w,.typed .spark::after,.typed .caret,.qmark,.genres li::before,.film-play::before,.film-dialog[open]{animation:none!important}.voice{transition:none}.genres li,.genres.armed li{transform:none;transition:none}.cta-wrap::after{display:none}.no-sdt .rise,.no-sdt .grow,.no-sdt .feelings li{opacity:1;transform:none;transition:none}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"head art" "info art";column-gap:clamp(24px,4cqw,64px);align-items:start;max-width:1200px;margin:0 auto}
+.hero-head{grid-area:head;align-self:end;padding-top:clamp(24px,5cqw,72px)}
+.hero-art{grid-area:art;position:relative;isolation:isolate;align-self:center}
+.hero-info{grid-area:info}
+.hero-when{margin:0;font-size:15px;font-weight:500;letter-spacing:.04em;color:#6A4FA3}
+.hero-tag{margin:10px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(46px,6.6cqw,92px);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
+.hero-tag em{color:#6A4FA3;position:relative;white-space:nowrap}
+.hero-tag em::after{content:"";position:absolute;left:0;right:.3em;bottom:.04em;height:.12em;border-radius:1em;z-index:-1;background:linear-gradient(90deg,#CFC6EC,#BFD9EE,#C6DDC5,#F6DDA8,#F7CDB5,#F2C3D0);transform-origin:0 50%;animation:sweep 1.2s cubic-bezier(.2,.75,.15,1) 1.4s both}
+.hero-tag span{isolation:isolate}
+.hero-sub{margin:14px 0 0;text-wrap:balance;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,2.4cqw,32px);line-height:1.2;color:#3E6A86}
+.hero-sama{display:flex;flex-direction:column;margin:clamp(28px,3.4cqw,44px) 0 0;padding-top:clamp(20px,2.4cqw,28px);border-top:1px solid #D9D5E3}
+.hero-sama .letters{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(48px,5.4cqw,72px);line-height:1;letter-spacing:.08em}
+.hero-sama em{margin-top:4px;font-family:'Instrument Serif',Georgia,serif;font-size:clamp(20px,2cqw,26px);line-height:1.2;color:#2F2B3D}
+.hero-dj{margin:12px 0 0;font-size:17px}
+.hero-terms{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:18px 0 0;font-size:clamp(14px,1.35cqw,16px);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6A4FA3}
+.hero-terms i{width:7px;height:7px;border-radius:50%;background:#F7CDB5;flex:none}
+.hero-terms i:nth-of-type(2){background:#BFD9EE}
+.hero-bonus{margin:6px 0 0;font-size:17px;color:#5E5A6E}
+.hero-bonus strong{color:#2F2B3D;font-weight:600}
+.hero-cta{display:flex;flex-direction:column;align-items:flex-start;margin:28px 0 0}
+.hero-dress{display:inline-flex;align-items:center;gap:14px;margin:22px 0 0;padding:8px 20px;border:1.5px solid #CFC6EC;border-radius:999px;font-size:16px;font-weight:600}
+.hero-dress span{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#6A4FA3}
+.hero-v2 .bloom{inset:2% -2% 20%;animation-duration:180s}
+.hero-v2 .petal{opacity:.55}
+@keyframes bloom{from{opacity:0;transform:translate(calc(var(--x)*-68%),calc(var(--y)*-68%)) scale(.4)}to{opacity:.55;transform:none}}
+.hero-photo{position:relative;display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 72%,transparent 98%),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect;animation:lift 1.2s cubic-bezier(.2,.75,.15,1) .2s both}
+@media (max-width:820px){
+.hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "art" "info";text-align:center}
+.hero-head{padding-top:8px}
+.hero-art{max-width:520px;width:100%;margin:14px auto 0}
+.hero-info{display:flex;flex-direction:column;align-items:center;margin-top:-8%}
+.hero-sama{border-top:0;padding-top:0;margin-top:0;position:relative}
+.hero-terms{justify-content:center}
+.hero-cta{align-items:center}
+}
+
+/* Hero motion: the photo grooves to a slow beat, notes float off the ukulele, the rainbow shimmers. */
+.hero-par{position:relative;transform:translate3d(calc(var(--px,0)*-14px),calc(var(--py,0)*-10px),0);transition:transform .6s cubic-bezier(.2,.75,.15,1)}
+.hero-v2 .bloom{transform-origin:50% 50%}
+.hero-art .bloom{translate:calc(var(--px,0)*18px) calc(var(--py,0)*14px);transition:translate .8s cubic-bezier(.2,.75,.15,1)}
+.groove{transform-origin:55% 100%;animation:groove 3.4s ease-in-out 2s infinite;will-change:transform}
+@keyframes groove{0%,100%{transform:rotate(0) translateY(0)}25%{transform:rotate(.7deg) translateY(-4px)}50%{transform:rotate(0) translateY(0)}75%{transform:rotate(-.7deg) translateY(-4px)}}
+.notes{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero-par{z-index:1}
+.note{position:absolute;font-size:clamp(20px,2.4cqw,34px);line-height:1;opacity:0;will-change:transform,opacity;text-shadow:0 2px 10px rgba(253,252,254,.9);animation:note 5.4s cubic-bezier(.3,.6,.4,1) calc(2.2s + var(--i)*.9s) infinite}
+@keyframes note{0%{opacity:0;transform:translate(0,0) scale(.5) rotate(-10deg)}15%{opacity:1}70%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),-180px) scale(1.15) rotate(14deg)}}
+.sparks{position:absolute;inset:0;pointer-events:none;z-index:1}
+.spark{position:absolute;width:14px;height:14px;background:#F6DDA8;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:twinkle 3.2s ease-in-out calc(var(--i)*-.55s) infinite}
+.spark:nth-child(2n){background:#CFC6EC;width:10px;height:10px}
+.spark:nth-child(3n){background:#F2C3D0}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+.hero-tag em::after{background:linear-gradient(90deg,#CFC6EC,#BFD9EE,#C6DDC5,#F6DDA8,#F7CDB5,#F2C3D0,#CFC6EC,#BFD9EE);background-size:200% 100%;animation:sweep 1.2s cubic-bezier(.2,.75,.15,1) 1.4s both,shimmer 4s linear 2.6s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.twerk{display:inline-block;transform-origin:50% 90%;animation:twerk 6s ease-in-out 2.8s infinite;cursor:default}
+.twerk:hover{animation:twerk-now .9s ease-in-out infinite}
+@keyframes twerk{0%,86%,100%{transform:none}88%{transform:skewX(-9deg) translateY(2px)}90%{transform:skewX(8deg) translateY(-1px)}92%{transform:skewX(-7deg) translateY(2px)}94%{transform:skewX(5deg)}96%{transform:skewX(-3deg) translateY(1px)}}
+@keyframes twerk-now{0%,100%{transform:none}20%{transform:skewX(-10deg) translateY(3px)}40%{transform:skewX(9deg) translateY(-1px)}60%{transform:skewX(-8deg) translateY(3px)}80%{transform:skewX(6deg)}}
+.hero-terms b{font-weight:inherit;display:inline-block;animation:lift .9s cubic-bezier(.2,.75,.15,1) calc(1.6s + var(--i)*.18s) both}
+.hero-terms i{animation:dot 2.4s ease-in-out infinite}
+.hero-terms i:nth-of-type(2){animation-delay:-1.2s}
+.hero-bonus,.hero-dj{animation:lift 1s cubic-bezier(.2,.75,.15,1) 1.3s both}
+.hero-cta{animation:lift 1s cubic-bezier(.2,.75,.15,1) 1.9s both}
+.hero-dress{position:relative;isolation:isolate;border-color:transparent;background:linear-gradient(#FDFCFE,#FDFCFE) padding-box,linear-gradient(90deg,#CFC6EC,#BFD9EE,#C6DDC5,#F6DDA8,#F7CDB5,#F2C3D0,#CFC6EC) border-box;background-size:100% 100%,200% 100%;animation:lift 1s cubic-bezier(.2,.75,.15,1) 2.1s both,pill 5s linear 3s infinite}
+@keyframes pill{to{background-position:0 0,-200% 0}}
+@media (max-width:600px){.spark:nth-child(n+5){display:none}.note{animation-duration:6s}}
+@media (prefers-reduced-motion:reduce){.groove,.note,.spark,.twerk,.twerk:hover,.hero-terms b,.hero-terms i,.hero-bonus,.hero-dj,.hero-cta,.hero-dress,.hero-photo,.hero-tag em::after{animation:none!important}.note,.spark{display:none}.hero-par,.hero-art .bloom{transform:none;translate:none;transition:none}}
 </style>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://samatopia.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://samatopia.com/">
-<meta property="og:title" content="SAMA · A Heartful Ecstatic Dance Ceremony · Ubud">
+<meta property="og:title" content="SAMA · A Soulful Ecstatic Dance Ceremony · Ubud">
 <meta property="og:description" content="From tears to twerking. Multi-genre ecstatic dance, cacao, live music and gentle somatic release. December 12, 2026 · InMovement, Ubud.">
 <meta property="og:image" content="https://samatopia.com/assets/share-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -174,18 +240,28 @@ SAMA</a>
 
 <main id="top">
 
-<section class="hero" style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 clamp(20px, 5cqw, 72px)">
-<div style="position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; justify-content: center; width: min(100%, 680px); aspect-ratio: 1 / 1">
-<span class="hero-orb" aria-hidden="true" style="width: 70%; aspect-ratio: 1; left: -38%; top: 6%; background: radial-gradient(closest-side, rgba(207,198,236,.55), rgba(207,198,236,0))"></span>
-<span class="hero-orb" aria-hidden="true" style="width: 64%; aspect-ratio: 1; right: -36%; top: 34%; background: radial-gradient(closest-side, rgba(246,221,168,.5), rgba(246,221,168,0)); animation-delay: -13s"></span>
-<div class="bloom" aria-hidden="true"><span class="petal" style="--i: 0; --x: 0; --y: -1; left: 31.667%; top: 6.667%; background: #CFC6EC"></span><span class="petal" style="--i: 1; --x: .866; --y: -.5; left: 53.317%; top: 19.167%; background: #BFD9EE"></span><span class="petal" style="--i: 2; --x: .866; --y: .5; left: 53.317%; top: 44.167%; background: #C6DDC5"></span><span class="petal" style="--i: 3; --x: 0; --y: 1; left: 31.667%; top: 56.667%; background: #F6DDA8"></span><span class="petal" style="--i: 4; --x: -.866; --y: .5; left: 10.017%; top: 44.167%; background: #F7CDB5"></span><span class="petal" style="--i: 5; --x: -.866; --y: -.5; left: 10.017%; top: 19.167%; background: #F2C3D0"></span></div>
-<h1 class="letters" aria-label="SAMA" style="position: relative; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(60px, 11cqw, 120px); line-height: 1; letter-spacing: 0.08em; margin-right: -0.08em"><span aria-hidden="true" style="--i: 0">S</span><span aria-hidden="true" style="--i: 1">A</span><span aria-hidden="true" style="--i: 2">M</span><span aria-hidden="true" style="--i: 3">A</span></h1>
-<p class="lift" style="--i: 0; position: relative; margin: 8px 0 0; max-width: 15em; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: clamp(20px, 2.2cqw, 28px); line-height: 1.2">A Heartful Ecstatic Dance Ceremony</p>
+<section class="hero hero-v2" style="padding: clamp(20px, 3cqw, 40px) clamp(20px, 5cqw, 72px) 0">
+<div class="hero-grid">
+<div class="hero-head">
+<p class="lift hero-when" style="--i: 0">Sat, 12 Dec 2026 · The IN Movement, Ubud</p>
+<h1 class="hero-tag"><span class="lift" style="--i: 1">From tears to <em class="twerk">twerking.</em></span></h1>
+<p class="lift hero-sub" style="--i: 2">Every emotion has a place on the dance floor.</p>
 </div>
-<p style="margin: clamp(16px, 2.4cqw, 32px) 0 0; max-width: 24em; font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(28px, 3.2cqw, 42px); line-height: 1.2"><span class="lift" style="--i: 1">From tears to twerking.</span><span class="lift" style="--i: 2">From stillness to wildness.</span><span class="lift" style="--i: 3">From letting go to coming alive.</span><em class="lift" style="--i: 4; color: #6A4FA3">Every emotion has a place on the dance floor.</em></p>
-<p style="margin: 20px 0 0; max-width: 32em">Cacao, live music, free movement and gentle somatic release. Space for every part of you.</p>
-<p style="margin: 6px 0 0; font-size: 16px; color: #5E5A6E">With Sasha X + guest musicians &amp; facilitators</p>
-<form data-ticket-form method="post" action="https://tickets.samatopia.com/api/checkout/sama" style="display: flex; flex-direction: column; align-items: center; margin-top: 28px"><input type="hidden" name="attempt"><input type="hidden" name="ref"><span class="cta-wrap"><button class="cta" type="submit" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 32px; border: 0; border-radius: 999px; background: #2F2B3D; color: #FFFFFF; font: inherit; font-weight: 500; cursor: pointer">Reserve Your Spot</button></span><p style="margin: 12px 0 0; font-size: 16px; color: #5E5A6E"><span data-price-now></span>Limited capacity</p></form>
+<div class="hero-art" aria-hidden="false">
+<div class="bloom" aria-hidden="true"><span class="petal" style="--i: 0; --x: 0; --y: -1; left: 31.667%; top: 6.667%; background: #CFC6EC"></span><span class="petal" style="--i: 1; --x: .866; --y: -.5; left: 53.317%; top: 19.167%; background: #BFD9EE"></span><span class="petal" style="--i: 2; --x: .866; --y: .5; left: 53.317%; top: 44.167%; background: #C6DDC5"></span><span class="petal" style="--i: 3; --x: 0; --y: 1; left: 31.667%; top: 56.667%; background: #F6DDA8"></span><span class="petal" style="--i: 4; --x: -.866; --y: .5; left: 10.017%; top: 44.167%; background: #F7CDB5"></span><span class="petal" style="--i: 5; --x: -.866; --y: -.5; left: 10.017%; top: 19.167%; background: #F2C3D0"></span></div>
+<div class="hero-par"><div class="groove"><img class="hero-photo" src="assets/sasha-ukulele-dancers.webp" alt="Sasha X playing a red ukulele among dancers dressed in white" width="1000" height="1234" fetchpriority="high" decoding="async"></div></div>
+<div class="notes" aria-hidden="true"><span class="note" style="--i: 0; --dx: 30px; left: 86%; top: 40%; color: #6A4FA3">♪</span><span class="note" style="--i: 1; --dx: -20px; left: 90%; top: 36%; color: #E79AB0">♫</span><span class="note" style="--i: 2; --dx: 40px; left: 82%; top: 42%; color: #3E6A86">♬</span><span class="note" style="--i: 3; --dx: -30px; left: 92%; top: 38%; color: #D9A441">♪</span><span class="note" style="--i: 4; --dx: 20px; left: 88%; top: 44%; color: #7FB08A">♫</span><span class="note" style="--i: 5; --dx: -10px; left: 84%; top: 39%; color: #E8946B">♩</span></div>
+<div class="sparks" aria-hidden="true"><span class="spark" style="--i: 0; left: 8%; top: 22%"></span><span class="spark" style="--i: 1; left: 90%; top: 14%"></span><span class="spark" style="--i: 2; left: 96%; top: 58%"></span><span class="spark" style="--i: 3; left: 4%; top: 66%"></span><span class="spark" style="--i: 4; left: 76%; top: 6%"></span><span class="spark" style="--i: 5; left: 30%; top: 10%"></span></div>
+</div>
+<div class="hero-info">
+<p class="hero-sama"><span class="letters" aria-label="SAMA"><span aria-hidden="true" style="--i: 0">S</span><span aria-hidden="true" style="--i: 1">A</span><span aria-hidden="true" style="--i: 2">M</span><span aria-hidden="true" style="--i: 3">A</span></span><em>A Soulful Ecstatic Dance Ceremony</em></p>
+<p class="hero-dj"><strong>DJ Sasha X</strong> + guest musicians</p>
+<p class="hero-terms"><b style="--i: 0">Cacao</b> <i></i> <b style="--i: 1">Live instruments</b> <i></i> <b style="--i: 2">Multi-genre music</b></p>
+<p class="hero-bonus"><strong>Post-event sauna + ice bath</strong> (included)</p>
+<form data-ticket-form method="post" action="https://tickets.samatopia.com/api/checkout/sama" class="hero-cta"><input type="hidden" name="attempt"><input type="hidden" name="ref"><span class="cta-wrap"><button class="cta" type="submit" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 32px; border: 0; border-radius: 999px; background: #2F2B3D; color: #FFFFFF; font: inherit; font-weight: 500; cursor: pointer">Reserve Your Spot</button></span><p style="margin: 12px 0 0; font-size: 16px; color: #5E5A6E"><span data-price-now></span>Limited capacity</p></form>
+<p class="hero-dress"><span>Dress code</span>White · Beige · Off-white</p>
+</div>
+</div>
 </section>
 
 <section style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 7cqw, 96px) clamp(20px, 5cqw, 72px) 0">
@@ -197,7 +273,7 @@ SAMA</a>
 </div>
 <div style="border-top: 1px solid #D9D5E3; padding: 16px 0 24px">
 <h2 style="margin: 0; font-size: 15px; font-weight: 500; color: #6A4FA3">Where</h2>
-<p style="margin: 6px 0 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 26px; line-height: 1.2"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+IN+Movement%2C+Nyuh+Kuning%2C+Bali">InMovement ↗</a></p>
+<p style="margin: 6px 0 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 26px; line-height: 1.2"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+IN+Movement%2C+Nyuh+Kuning%2C+Bali">The IN Movement ↗</a></p>
 <p style="margin: 4px 0 0; font-size: 16px; color: #5E5A6E">Ubud, Bali</p>
 </div>
 <div style="border-top: 1px solid #D9D5E3; padding: 16px 0 24px">
@@ -434,7 +510,7 @@ SAMA</a>
 </main>
 
 <footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 24px; max-width: 1200px; margin: 0 auto; padding: 8px clamp(20px, 5cqw, 72px) 24px; font-size: 15px; color: #5E5A6E">
-<span style="min-height: 44px; display: inline-flex; align-items: center">SAMA · A Heartful Ecstatic Dance Ceremony</span>
+<span style="min-height: 44px; display: inline-flex; align-items: center">SAMA · A Soulful Ecstatic Dance Ceremony</span>
 <a href="https://t.me/sama_samatopia_bot?start=ask" target="_blank" rel="noopener" style="min-height: 44px; display: inline-flex; align-items: center">Questions on Telegram ↗</a>
 <a href="#top" style="min-height: 44px; display: inline-flex; align-items: center">Back to the beginning ↑</a>
 </footer>
