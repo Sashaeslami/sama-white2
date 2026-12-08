@@ -5,6 +5,31 @@ const forms = [...document.querySelectorAll('form[data-ticket-form]')];
 const linkedCode = new URLSearchParams(location.search).get('ref')?.trim().toUpperCase() || '';
 const code = /^[A-Z0-9][A-Z0-9-]{2,31}$/.test(linkedCode) ? linkedCode : '';
 
+// Where did this visitor come from? One label per visit: an ad's utm_source, a code link (ref:CODE),
+// the site that linked here, or "direct". The ticketing site counts unique visitors per label, and the
+// Reserve buttons carry the label along so each reservation shows its source in the admin.
+const TRACK = 'https://tickets.samatopia.com/api/visit';
+const params = new URLSearchParams(location.search);
+const host = (() => { try { const h = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|web)\./, ''); return /(^|\.)samatopia\.com$/.test(h) ? '' : h; } catch { return ''; } })();
+const utm = (params.get('utm_source') || '').trim().toLowerCase();
+const label = utm || (code ? 'ref:' + code.toLowerCase() : '') || (params.has('fbclid') ? 'facebook.com' : '') || (params.has('gclid') ? 'google ads' : '') || host || 'direct';
+const campaign = (params.get('utm_campaign') || '').trim().toLowerCase();
+let source = label;
+try {
+  // Reservations credit the last real link (not "direct") a visitor arrived from within 14 days.
+  const saved = JSON.parse(localStorage.getItem('sama_src') || 'null');
+  if (label !== 'direct') localStorage.setItem('sama_src', JSON.stringify({ source: label, at: Date.now() }));
+  else if (saved && Date.now() - saved.at < 14 * 86400000) source = saved.source;
+} catch { /* private mode: use this visit's label */ }
+try {
+  let visitor = localStorage.getItem('sama_vid');
+  if (!/^[a-f0-9]{32}$/.test(visitor || '')) {
+    visitor = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
+    localStorage.setItem('sama_vid', visitor);
+  }
+  if (!navigator.webdriver) navigator.sendBeacon(TRACK, JSON.stringify({ visitor, source: label, campaign, event: 'sama' }));
+} catch { /* counting must never break the page */ }
+
 let attempt = '';
 let startedAt = 0;
 for (const form of forms) {
@@ -16,6 +41,9 @@ for (const form of forms) {
     }
     form.elements.namedItem('attempt').value = attempt;
     form.elements.namedItem('ref').value = code;
+    let src = form.elements.namedItem('src');
+    if (!src) { src = document.createElement('input'); src.type = 'hidden'; src.name = 'src'; form.append(src); }
+    src.value = source;
   });
 }
 
